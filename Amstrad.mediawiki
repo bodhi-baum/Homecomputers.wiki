@@ -1,6 +1,7 @@
 == CPC 464 ==
 === Emulators ===
-* [https://github.com/raldus/roland roland] 
+* [https://github.com/raldus/roland roland]
+* [https://github.com/chernandezba/zesarux zesarux]
 
 == Amstrad Joyce ==
 * [http://www.8bit-wiki.de/index.php?id=3&filt=Amstrad/Joyce-PCW/manual/&cid=4981&mode=dl&tx=8340a9c0000 Joyce - mehr als ein Textsystem 1]
