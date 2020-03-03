@@ -1,5 +1,5 @@
 = CPC 464 =
-=== Emulators ===
+== Emulators ==
 * [https://github.com/raldus/roland roland]
 * [https://github.com/chernandezba/zesarux zesarux]
 
@@ -8,7 +8,7 @@
 * [http://www.8bit-wiki.de/index.php?id=3&filt=Amstrad/Joyce-PCW/manual/&cid=4982&mode=dl&tx=536fd2c0000 Joyce - mehr als ein Textsystem 2]
 * [http://www.8bit-wiki.de/index.php?id=3&filt=Amstrad/Joyce-PCW/manual/&cid=8614&mode=dl&tx=901d6d60000 Joyce Servicemanual, Reparatur und Aufbau]
 * [http://www.8bit-wiki.de/index.php?id=3&filt=Amstrad/Joyce-PCW/manual/&cid=4983&mode=dl&tx=4b396960000 Textverarbeitung Tasword 8000 (CP/M)]
-=== Emulators ===
+== Emulators ==
 * [https://github.com/pld-linux/joyce JOYCE - an Amstrad PCW emulator]
 * [https://www.zophar.net/linux/pcw/joyce.html Joyce Amstrad PCW Emulator]
 * [http://www.seasip.info/Unix/Joyce/download.html Amstrad Joyce Emulator]
