@@ -1,4 +1,4 @@
-== Sinclair Spectrum ==
+= Sinclair Spectrum =
 * [https://www.manualslib.com/manual/1287959/Sinclair-Zx-Spectrum.html ZX Spectrum / ZX Spectrum+ Service Manual] 
 * [https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxiZXJ0eWZyb21ka3xneDo3ZTY1NzMzOTE4MzEyYTJl ZX Spectrum 2 Manual]
 
