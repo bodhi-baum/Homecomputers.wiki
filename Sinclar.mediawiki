@@ -11,7 +11,7 @@ is an 8-bit British home computer that was first released in late 1989. It was d
 
 Released at a time when 16-bit home computers were more prevalent and a lack of commercial software titles led to it being a commercial failure, yet it had an active community of disk magazines and hobbyist coders.
 
-=== Emulators ==
+== Emulators ==
 * [https://github.com/simonowen/simcoupe SimCoupe]
 
 == Documents and programs ==
