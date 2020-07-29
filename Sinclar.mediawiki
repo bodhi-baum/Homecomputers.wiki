@@ -3,3 +3,16 @@
 * [https://www.manualslib.com/manual/1287959/Sinclair-Zx-Spectrum.html ZX Spectrum / ZX Spectrum+ Service Manual] 
 * [https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxiZXJ0eWZyb21ka3xneDo3ZTY1NzMzOTE4MzEyYTJl ZX Spectrum 2 Manual]
 
+= Derivates =
+There is a huge number of derivates of the Sinclair Computers. Most of them aim to replica the ZX Spectrum, however there are also a lot of which 
+
+= SAM Coupé =
+is an 8-bit British home computer that was first released in late 1989. It was designed to have compatibility with the Sinclair ZX Spectrum, albeit in 48K mode only. It features a compatible screen mode and emulated compatibility, and was marketed as a logical upgrade from the Spectrum. It was originally manufactured by Miles Gordon Technology (MGT), based in Swansea in the United Kingdom.
+
+Released at a time when 16-bit home computers were more prevalent and a lack of commercial software titles led to it being a commercial failure, yet it had an active community of disk magazines and hobbyist coders.
+
+== Emulators =
+* [https://github.com/simonowen/simcoupe SimCoupe]
+
+== Documents and programs =
+* [ftp://ftp.nvg.ntnu.no/pub/sam-coupe/ Huge amount of stuff for the SamCoupé] 
