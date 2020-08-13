@@ -16,4 +16,4 @@ Released at a time when 16-bit home computers were more prevalent and a lack of 
 
 == Documents and programs ==
 * [ftp://ftp.nvg.ntnu.no/pub/sam-coupe/ Huge amount of stuff for the SamCoupé]
-* (https://github.com/programandala-net/solo-forth solo-forth for ZX Spectrum 128 upwards) 
+* [https://github.com/programandala-net/solo-forth solo-forth for ZX Spectrum 128 upwards] 
