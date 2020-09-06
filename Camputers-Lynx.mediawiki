@@ -1,0 +1,12 @@
+The Lynx was an 8-bit British home computer that was first released in early 1983 as a 48 kB model. Several models were available with 48 kB, 96 kB or 128 kB RAM. It was possible to reach 192 kB with RAM expansions on board. John Shireff designed the hardware and Davis Jansons the firmware.
+
+The machine was based around a Z80A CPU clocked at 4 MHz (6 MHz for the 128/192 kB models) and featured a Motorola 6845 as video controller. It was possible to run CP/M with the optional 5.25" floppy disk-drive on the 96 kB and 128 kB models. 
+
+== Further Information ==
+Some further information can be found at
+* [http://www.russelldavis.org/CamputersLynx/files/ Russell Davis.org]
+* [https://www.youtube.com/watch?v=87sfLMI7NiQ&t=915s Programming the CPU]
+
+== Emulators ==
+* [http://www.russelldavis.org/CamputersLynx/PALE/ PALE]
+* [https://jynxemulator.wordpress.com/ Jynxemulator] 
