@@ -9,4 +9,7 @@ Some further information can be found at
 
 == Emulators ==
 * [http://www.russelldavis.org/CamputersLynx/PALE/ PALE]
-* [https://jynxemulator.wordpress.com/ Jynxemulator] 
+* [https://jynxemulator.wordpress.com/ Jynxemulator]
+
+== Software ==
+* A lot of software for the lynx can be found at [https://archive.org/details/Camputers_Lynx_TOSEC_2012_04_23 Archive.org]
