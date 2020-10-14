@@ -10,6 +10,7 @@ Some further information can be found at
 == Emulators ==
 * [http://www.russelldavis.org/CamputersLynx/PALE/ PALE]
 * [https://jynxemulator.wordpress.com/ Jynxemulator]
+* [https://www.dropbox.com/s/7frcmckwmdb9rcz/Jynx%201_0_9%20Raspberry%20PI%20Edition.tar.gz?dl=0 Jynx 1.09 - Especially for the Raspberry Pie]
 
 == Software ==
 * A lot of software for the lynx can be found at [https://archive.org/details/Camputers_Lynx_TOSEC_2012_04_23 Archive.org]
