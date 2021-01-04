@@ -1,4 +1,8 @@
 = CPC 464 =
+The CPC 464 was the first homecomputer in a row of three. He came out in 1984 and had - as many other hc of this time - a Zilog 80 processor, which gave the user the oppurtunity to use the whole range of CP/M-Software.
+
+A year later, in 1985 - came the successor called CPC 664, which also had 64 kB of RAM and just a few minor improvements, compared to the CPC 464. The 664 vanished and the CPC 6128 appeared on the market and had 128 kB of RAM and some improvements in design.
+ 
 == Emulators ==
 * [https://github.com/raldus/roland roland]
 * [https://github.com/chernandezba/zesarux zesarux]
